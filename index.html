@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fathima Sana C U</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="images/favicon2.png">
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/79905de36e.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="containers">
+        <nav>
+          <a href="#home" id="logo"><img src="images/sana.gif" alt="logo" class="logo"></a>
+
+          <ul id="sidemenu"> 
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certificates">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="Sana_Resume.pdf" target="-blank">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" id="ham-menu" onclick="openmenu()"></i>
+        </nav>
+      </div>
+      <div class="top-container">
+        <h1>Hi I'm<br><span>Fathima</span> Sana C U,<br></h1>
+        <p>An eager, fast learner with strong coding skills, committed to ongoing skill improvement in a changing industry.</p>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="column-1">
+            <!--<img src="images/sanaa_image.jpg" class="profile"> -->
+          </div>
+          <div class="column-2">
+            <h1 class="about-h1">About Me</h1>
+            <p>
+              Hello! I'm <span>Fathima Sana C U</span><br>
+              An aspiring engineer who is passionate about problem solving and committed to continuous learning and personal growth.
+            </p>
+            <div class="about-li">
+              <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+              <p class="tab-links" onclick="opentab('skill')">Skill</p>
+              <!--<p class="tab-links" onclick="opentab('practise')">Practise</p>-->
+            </div>
+            <div class="about-content active-tab" id="education">
+              <ul>
+                <li><span>B.E - Computer Science And Engineering-80%</span><br>P A College of Engineering,<br>2021-2025.</li>
+                <li><span>HSC-96%</span><br>Chemnad Jama-ath,<br>2019-2021.</li>
+                <li><span>SSLC-98%</span><br>Dhakeerath Higher Secondary,<br>2018-2019.</li>
+
+              </ul>
+            </div>
+            <div class="about-content" id="skill">
+              <ul>
+                <li><span>Programming</span><br>Python, SQL</li>
+                <li><span>Scripting</span><br>HTML, CSS</li>
+                <li><span>FrameWorks</span><br>Flask</li>
+              </ul>
+            </div>
+            <!--<div class="about-content" id="practise">
+              <ul>
+                <li><span><a href="https://leetcode.com/fathimasanacu/" target="_blank">Leetcode</a></span><br>Solved 200+ problems</li>
+                <li><span><a href="https://www.hackerrank.com/rameshkanna410" target="_blank">Hackerrank</a></span><br>Obtained Certificates</li>
+              </ul>
+            </div>-->
+          </div>
+        </div>     
+      </div>
+    </div> 
+
+    <!-- CERTIFICATIONS -->
+    <div id="certificates">
+      <div class="container">
+        <div class="certifacte-container" id="certificate">
+          <center>
+            <h1 class="about-h1" id="p">Certifications</h1>
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500">
+              <div class="carousel-inner">
+                <div class="carousel-item active"><img src="images/certificate/Machine_Learning.jpeg" class="d-block w-100" alt="..."></div>
+                <div class="carousel-item"><img src="images/certificate/python_internship.jpeg" class="d-block w-100" alt="..."></div>
+                <div class="carousel-item"><img src="images/certificate/Flask.jpeg" class="d-block w-100" alt="..."></div>
+                <div class="carousel-item"><img src="images/certificate/concepts in SQL.jpeg" class="d-block w-100" alt="..."></div>
+                <div class="carousel-item"><img src="images/certificate/aws_certification.jpg" class="d-block w-100" alt="..."></div>
+
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </center>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div id="projects">
+      <div class="container">
+        <h1 class="about-h1" id="p">Projects</h1>
+        <div class="project-list">
+
+          <div class="pro">
+            <img src="./images/ai.jpeg">
+            <div class="description">
+              <h3>AI Powered Skin Lesion Classification</h3>
+              <p>Built an AI web app using CNN to detect and classify skin lesions from dermoscopic images. Integrated an LLM to generate detailed explanations of classification results.</p>
+             <a href="https://github.com/sanacu0812/AI-Powered-Skin-Lesion-Classification"target="-blank"> <i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+          </div>
+
+          <div class="pro">
+            <img src="./images/info3.png" alt="">
+            <div class="description">
+              <h3>InfoGenie - A web based bot</h3>
+              <p>Implemented for college admission process. Developed using React, HTML, CSS and Javascript.</p>
+             <a href="https://github.com/sanacu0812/InfogenieChatbot"target="-blank"> <i class="fa-solid fa-up-right-from-square"></i></a>
+
+            </div>
+          </div>
+
+          <div class="pro" id="p3">
+            <img src="./images/website.jpg">
+            <div class="description">
+              <h3>Digital Board</h3>
+              <p>Displays received wireless data on an LCD screen with scrolling text. Developed using C++ with Arduino, using LiquidCrystal for LCD control.</p>
+              <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+   <!-- --------------contact--------------------------- -->
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-icon">
+        <h1 class="about-h1" id="con-t">Contact Me</h1>
+        <p><i class="fa-solid fa-phone fa"></i><a href="tel://7558995379" style="text-decoration: none;color: aliceblue;">7558995379</a></p>
+        <p><i class="fa-solid fa-envelope"></i><a href="mailto:sanacu2804@gmail.com" style="text-decoration: none;color: aliceblue;">sanacu2804@gmail.com</a></p>
+     <div class="social-icon">
+      <a href="https://www.instagram.com/___sa.na__/" target="-blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/sana-cu/" target="-blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/sanacu0812" target="-blank"><i class="fa-brands fa-github"></i></a>
+     </div>
+     </div>
+     
+  </div>
+  </div>
+  <!-- <div class="to-top">
+    <a href="#"><span><i class="fa-regular fa-arrow-up"></i></span></a>
+  </div> -->
+  <div class="copyrights">
+    <center>
+    <p>Copyright © 2025. All rights reserved @ Fathima Sana C U</p>
+  </center>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
